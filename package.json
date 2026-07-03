@@ -1,0 +1,16 @@
+{
+  "name": "nodemongo",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "start": "node --watch  --env-file .env  ."
+  },
+  "dependencies": {
+    "mongodb": "^7.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.0"
+  }
+}
